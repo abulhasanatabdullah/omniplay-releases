@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OmniPlay ডাউনলোড করুন</title>
+<meta name="description" content="Android ফোনের জন্য গান ও ভিডিও প্লেয়ার। বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না।">
+<meta name="theme-color" content="#0B0D12">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OmniPlay ডাউনলোড করুন">
+<meta property="og:description" content="Android ফোনের জন্য গান ও ভিডিও প্লেয়ার। বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না।">
+<meta property="og:url" content="https://abulhasanatabdullah.github.io/omniplay-releases/">
+<meta property="og:image" content="https://abulhasanatabdullah.github.io/omniplay-releases/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#0B0D12;--card:#13161E;--line:#2B3040;--text:#F2EFE9;--soft:#A6AAB8;--amber:#F2B35A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:18px/1.65 "Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",system-ui,sans-serif}
+main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+.top{text-align:center;padding-top:36px}
+.top img{width:104px;height:104px;display:block;margin:0 auto 14px}
+h1{font-size:40px;line-height:1.2;margin:0}
+.lead{margin:8px auto 24px;color:var(--soft);max-width:26em}
+.get{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:380px;min-height:64px;margin:0 auto;padding:12px 24px;border-radius:32px;background:var(--amber);color:#231500;font-size:22px;font-weight:700;text-decoration:none}
+.get:hover{background:#FFC67A}
+a:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.meta{margin:12px 0 0;color:var(--soft);font-size:16px}
+.note{max-width:30em;margin:18px auto 0;padding:12px 18px;border-radius:16px;background:#3A2D18;color:#FFDDB0;font-size:16px}
+.shots{display:flex;gap:18px;justify-content:center;margin:44px 0 0}
+.shots img{width:100%;max-width:250px;min-width:0;height:auto;flex:1 1 0;border-radius:22px;border:1px solid var(--line)}
+h2{font-size:26px;line-height:1.35;margin:56px 0 16px}
+ol{list-style:none;margin:0;padding:0;counter-reset:n;display:grid;gap:12px}
+ol li{counter-increment:n;background:var(--card);border-radius:20px;padding:16px 20px 16px 68px;position:relative}
+ol li::before{content:counter(n,bengali);position:absolute;left:18px;top:16px;width:34px;height:34px;border-radius:50%;background:#3A2D18;color:var(--amber);font-weight:700;display:grid;place-items:center}
+ol b{display:block}
+ol span,.old{color:var(--soft)}
+.has{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 32px}
+.has li{padding:12px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:56px;padding-bottom:40px;color:var(--soft);font-size:16px}
+footer a{color:var(--amber)}
+@media(max-width:640px){.shots{justify-content:flex-start;overflow-x:auto;margin:40px -20px 0;padding:0 20px 8px;scroll-snap-type:x proximity;scroll-padding:20px}.shots img{flex:0 0 58%;scroll-snap-align:start}}
+</style>
+</head>
+<body>
+<main>
+<section class="top">
+  <img src="img/logo.svg" alt="">
+  <h1>OmniPlay</h1>
+  <p class="lead">আপনার ফোনের গান ও ভিডিও চালানোর অ্যাপ। বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না।</p>
+  <a class="get" id="get" href="https://github.com/abulhasanatabdullah/omniplay-releases/releases/download/v0.3.0/OmniPlay-0.3.0.apk">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>
+    ডাউনলোড করুন</a>
+  <p class="meta">সংস্করণ <span id="ver">0.3.0</span> · <span id="size">34</span> MB · Android 8 বা নতুন</p>
+  <p class="note" id="inapp" hidden>ডাউনলোড শুরু না হলে ওপরের কোণের তিন ফোঁটা মেনু থেকে পেজটা Chrome বা ফোনের ব্রাউজারে খুলুন।</p>
+  <p class="note" id="ios" hidden>OmniPlay শুধু Android ফোনে চলে। iPhone বা iPad-এ বসানো যাবে না।</p>
+</section>
+
+<div class="shots">
+  <img src="img/videos.webp" width="540" height="1030" alt="OmniPlay-এ ভিডিওর তালিকা">
+  <img src="img/song.webp" width="540" height="1030" alt="OmniPlay-এ গান চলছে">
+  <img src="img/settings.webp" width="540" height="1030" alt="OmniPlay-এর সেটিংস">
+</div>
+
+<h2>যেভাবে ইনস্টল করবেন</h2>
+<ol>
+  <li><b>ডাউনলোড হওয়া ফাইলে চাপ দিন</b><span>ফাইলটা নোটিফিকেশনে বা ফোনের Downloads-এ পাবেন।</span></li>
+  <li><b>ফোন অনুমতি চাইলে দিন</b><span>অ্যাপটা Play Store-এ নেই, তাই ফোন সতর্ক করতে পারে। ব্রাউজারকে অ্যাপ ইনস্টল করার অনুমতি দিয়ে ফিরে আসুন।</span></li>
+  <li><b>ইনস্টল চেপে অ্যাপ খুলুন</b><span>প্রথমবার ভিডিও পড়ার অনুমতি চাইবে, গানের পাতা খুললে গানেরও।</span></li>
+</ol>
+<p class="old">আগে থেকে OmniPlay থাকলে মুছবেন না, তার ওপরেই ইনস্টল করুন। আপনার সেটিংস থেকে যাবে।</p>
+
+<h2>যা যা পাবেন</h2>
+<ul class="has">
+  <li>গান আর ভিডিও এক অ্যাপেই</li>
+  <li>ভিডিও যেখানে থেমেছিল, সেখান থেকেই শুরু</li>
+  <li>আঙুল টেনে আলো, শব্দ আর সময় বদলানো</li>
+  <li>সাবটাইটেল, প্লেলিস্ট ও পছন্দের তালিকা</li>
+  <li>নতুন সংস্করণ এলে অ্যাপের ভেতরেই আপডেট</li>
+  <li>ইন্টারনেট লাগে শুধু আপডেটের জন্য</li>
+</ul>
+</main>
+<footer><a href="https://github.com/abulhasanatabdullah/omniplay-releases/releases">আগের সব সংস্করণ</a></footer>
+<script>
+(function(){
+  var ua=navigator.userAgent;
+  if(/iPhone|iPad|iPod/.test(ua))document.getElementById('ios').hidden=false;
+  else if(/FBAN|FBAV|FB_IAB|Instagram|; wv\)/.test(ua))document.getElementById('inapp').hidden=false;
+  // The button already works as written; this only moves it on to a newer release.
+  fetch('https://api.github.com/repos/abulhasanatabdullah/omniplay-releases/releases/latest')
+    .then(function(r){return r.ok?r.json():null})
+    .then(function(d){
+      var v=d&&/^v(\d+\.\d+\.\d+)$/.exec(d.tag_name);if(!v)return;
+      var a=d.assets.filter(function(x){return x.name==='OmniPlay-'+v[1]+'.apk'})[0];if(!a)return;
+      document.getElementById('get').href=a.browser_download_url;
+      document.getElementById('ver').textContent=v[1];
+      document.getElementById('size').textContent=Math.round(a.size/1048576);
+    }).catch(function(){});
+})();
+</script>
+</body>
+</html>
