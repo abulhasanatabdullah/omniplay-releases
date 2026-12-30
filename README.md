@@ -1,24 +1,22 @@
 # OmniPlay
 
-A local video player for Android. No ads, no network access, no accounts: it plays the videos on your phone.
+গান ও ভিডিও চালানোর Android অ্যাপ। বিজ্ঞাপন নেই, অ্যাকাউন্ট লাগে না। ইন্টারনেট লাগে শুধু অ্যাপের আপডেটের জন্য।
 
-## Download
+## [ডাউনলোড করুন](https://abulhasanatabdullah.github.io/omniplay-releases/)
 
-Get the latest APK from the **Releases** page (right side of this page): [latest release](../../releases/latest).
+Android 8.0 বা নতুন ফোন লাগবে।
 
-Current version: **0.1.0**. SHA-256 of `OmniPlay-0.1.0.apk`:
+1. ওপরের লিংক খুলে "ডাউনলোড করুন" বোতামে চাপ দিন।
+2. ডাউনলোড হওয়া ফাইলে চাপ দিন। ফোন অনুমতি চাইলে ব্রাউজারকে অ্যাপ ইনস্টল করার অনুমতি দিন। অ্যাপটা Play Store-এ নেই, তাই এটা স্বাভাবিক।
+3. ইনস্টল করে অ্যাপ খুলুন, আর ভিডিও পড়ার অনুমতি দিন।
 
-```
-91c71f1af2c656cf466ae7d0a67c82a816ec87b0609dcca16a1ae3a2e730335f
-```
+আগে থেকে OmniPlay থাকলে মুছবেন না, তার ওপরেই ইনস্টল করুন। 0.3.0 থেকে পরের আপডেট অ্যাপের ভেতরেই পাওয়া যায়।
 
-## Install (বাংলায়)
+## In English
 
-1. ফোনে ব্রাউজার দিয়ে ওপরের "latest release" খুলে `OmniPlay-0.1.0.apk` ডাউনলোড করুন।
-2. ডাউনলোড হওয়া ফাইলে চাপ দিন। ফোন "অজানা উৎস থেকে ইনস্টল" অনুমতি চাইলে সেই অ্যাপের (ব্রাউজারের) জন্য অনুমতি দিন, তারপর ইনস্টল করুন। Play Store-এ না থাকায় এটা স্বাভাবিক।
-3. অ্যাপ প্রথমবার খুললে ভিডিও পড়ার অনুমতি দিন।
+A music and video player for Android 8.0 (API 26) or newer. No ads and no accounts. It uses the internet only to check for and download its own updates.
 
-Requires Android 8.0 (API 26) or newer.
+[Download page](https://abulhasanatabdullah.github.io/omniplay-releases/) · [All versions](../../releases). The SHA-256 of each APK is shown beside it on its release.
 
 ## Licences
 
