@@ -47,6 +47,8 @@ A music and video player for Android 8.0 (API 26) or newer. No ads and no accoun
 
 [Download page](https://abulhasanatabdullah.github.io/omniplay-releases/) · [All versions](../../releases). The SHA-256 of each APK is shown beside it on its release.
 
+Using [Obtainium](https://github.com/ImranR98/Obtainium)? Add OmniPlay with this link: `obtainium://add/https://github.com/abulhasanatabdullah/omniplay-releases`
+
 ## Licences
 
 OmniPlay uses FFmpeg and mpv under the GNU LGPL, built without `--enable-gpl` and `--enable-nonfree` and linked as separate shared libraries. The full list of components is in the app under Settings > About and open-source licences. The source code of the LGPL components and the instructions to rebuild them are available on request; the contact is shown in the same screen.
